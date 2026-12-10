@@ -15,147 +15,187 @@ window.MathJax = {
   src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
 
 
-<style>
-  :root {
-    --verd: #2e7d32;
-    --verd-fosc: #1b5e20;
-    --verd-clar: #e8f5e9;
-    --groc: #fff8e1;
-    --taronja: #ef6c00;
-    --blau: #1565c0;
-    --blau-clar: #e3f2fd;
-    --vermell: #c62828;
-    --vermell-clar: #ffebee;
-    --gris: #f5f5f5;
-    --text: #1a1a1a;
-  }
-  * { box-sizing: border-box; }
-  body {
-    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
-    max-width: 1000px;
-    margin: 1.5rem auto;
-    padding: 0 1rem;
-    line-height: 1.65;
-    color: var(--text);
-    background: #fafafa;
-  }
-  h1 { color: var(--verd-fosc); border-bottom: 3px solid var(--verd); padding-bottom: .3rem; font-size: 1.4rem; }
-  h2 { color: var(--verd); margin-top: 1.8rem; font-size: 1.15rem; border-left: 4px solid var(--verd); padding-left: .6rem; }
-  h3 { color: var(--verd-fosc); font-size: 1.02rem; margin-top: 1.2rem; }
+<style>body {
+    background: #050d16;
+    color: #e8ffff;
+    font-family: 'Segoe UI', sans-serif;
+}
 
-  .box {
-    background: #fff;
-    border-left: 5px solid var(--verd);
-    padding: 1rem 1.2rem;
-    margin: 1rem 0;
-    border-radius: 0 8px 8px 0;
-    box-shadow: 0 1px 4px rgba(0,0,0,.08);
-  }
-  .box.nota { background: var(--groc); border-left-color: var(--taronja); font-size: .93rem; }
-  .box.result { background: var(--verd-clar); border-left-color: var(--verd-fosc); font-weight: 600; }
-  .box.avís { background: var(--vermell-clar); border-left-color: var(--vermell); }
-  .box.info { background: var(--blau-clar); border-left-color: var(--blau); }
+/* FONDO */
+.container {
+    background: rgba(10, 25, 38, 0.95);
+    border: 1px solid #00ffc8;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(0,255,200,0.12);
+    padding: 30px;
+}
 
-  /* Taula resum */
-  .taula-wrap {
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-    border-radius: 8px;
-    box-shadow: 0 1px 4px rgba(0,0,0,.08);
-    background: #fff;
-    margin: 1rem 0;
-  }
-  table.resum {
-    border-collapse: collapse;
-    width: 100%;
-    min-width: 520px;
-    font-size: .92rem;
-  }
-  table.resum th,
-  table.resum td {
-    border: 1px solid #c8e6c9;
-    padding: .5rem .6rem;
+/* TITULO PRINCIPAL */
+h1 {
+    color: #00ffd0;
     text-align: center;
-    white-space: nowrap;
-  }
-  table.resum thead th {
-    background: var(--verd);
-    color: #fff;
-    font-size: .9rem;
-  }
-  table.resum tbody tr:nth-child(even) { background: var(--gris); }
-  table.resum tbody tr:hover { background: var(--verd-clar); }
+    font-size: 40px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    text-shadow: 0 0 10px #00ffd0, 0 0 30px #00aaff;
+    padding: 25px;
+    border-bottom: 2px solid #00ffd0;
+}
 
-  /* Taula comparació bilateral vs unilateral */
-  table.comparacio {
-    border-collapse: collapse;
-    width: 100%;
-    min-width: 540px;
-    font-size: .92rem;
-  }
-  table.comparacio th,
-  table.comparacio td {
-    border: 1px solid #c8e6c9;
-    padding: .5rem .6rem;
-    text-align: center;
-  }
-  table.comparacio thead th {
-    background: #37474f;
-    color: #fff;
-    font-size: .9rem;
-  }
-  table.comparacio tbody tr.bil td:first-child { border-left: 4px solid var(--blau); }
-  table.comparacio tbody tr.uni td:first-child { border-left: 4px solid var(--vermell); }
-  table.comparacio tbody tr.bil { background: #e3f2fd; }
-  table.comparacio tbody tr.uni { background: #ffebee; }
-  .ok { color: #2e7d32; font-weight: 700; }
-  .no { color: #c62828; font-weight: 700; }
+/* SUBTITULOS */
+h2 {
+    color: #00ffd0;
+    padding: 15px;
+    border-left: 5px solid #00ffd0;
+    background: linear-gradient(90deg, #103b42, transparent);
+    border-radius: 5px;
+    margin-top: 40px;
+    text-shadow: 0 0 8px #00ffd0;
+}
 
-  /* Passos càlcul */
-  .calc {
-    background: #fff;
-    border: 1px solid #c8e6c9;
-    border-radius: 8px;
-    padding: .8rem 1rem;
-    margin: .8rem 0;
-    overflow-x: auto;
-  }
-  .calc .et {
-    font-size: .8rem;
+/* TEXTO */
+p {
+    color: #c4dce5;
+    line-height: 1.9;
+}
+
+/* TABLAS */
+table {
+    background: #0b1c2a;
+    color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #00ffd0;
+}
+
+th {
+    background: linear-gradient(90deg, #006b63, #00bfa5);
+    color: white;
+    padding: 16px;
+}
+
+td {
+    padding: 13px;
+    border-bottom: 1px solid #16434b;
+}
+
+tbody tr {
+    transition: 0.3s;
+}
+
+tbody tr:hover {
+    background: #12443f;
+    box-shadow: inset 0 0 15px #00ffd0;
+}
+
+/* TARJETAS */
+.card {
+    background: linear-gradient(145deg, #102b3c, #071722);
+    border: 1px solid #00cbb0;
+    border-radius: 18px;
+    color: white;
+    transition: all 0.4s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 0 25px #00ffd055;
+    border-color: #00ffd0;
+}
+
+/* IMAGENES */
+img {
+    border-radius: 15px;
+    border: 1px solid #00ffd0;
+    box-shadow: 0 0 15px #00ffd033;
+    transition: 0.4s;
+}
+
+img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 25px #00ffd0;
+}
+
+/* CALCULOS */
+.calc {
+    background: #0b202b;
+    border: 1px solid #00ffd0;
+    border-radius: 16px;
+    padding: 25px;
+    color: #ffffff;
+    box-shadow: 0 0 18px #00ffd022;
+    margin: 25px 0;
+}
+
+/* ETIQUETAS */
+.et {
+    color: #00ffd0;
+    font-size: 20px;
+    font-weight: bold;
     text-transform: uppercase;
-    letter-spacing: .5px;
-    color: #666;
-    font-weight: 700;
-    margin-bottom: .3rem;
-  }
+    margin-bottom: 15px;
+}
 
-  /* Dues columnes conclusions */
-  .dues-cols {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1rem;
-    margin: 1rem 0;
-  }
-  .dues-cols > div {
-    background: #fff;
-    border-radius: 8px;
-    padding: 1rem;
-    box-shadow: 0 1px 4px rgba(0,0,0,.08);
-  }
-  .dues-cols .bil { border-top: 4px solid var(--blau); }
-  .dues-cols .uni { border-top: 4px solid var(--vermell); }
-  .dues-cols h4 { margin: 0 0 .5rem; font-size: 1rem; }
-  .dues-cols .bil h4 { color: var(--blau); }
-  .dues-cols .uni h4 { color: var(--vermell); }
-  @media (max-width: 640px) { .dues-cols { grid-template-columns: 1fr; } }
+/* BOTONES */
+.btn {
+    background: #00d9b5;
+    color: #04151c;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
 
-  @media (max-width: 600px) {
-    body { font-size: 15px; padding: 0 .6rem; }
-    h1 { font-size: 1.15rem; }
-    table.resum, table.comparacio { font-size: .82rem; min-width: 460px; }
-    table.resum th, table.resum td,
-    table.comparacio th, table.comparacio td { padding: .35rem .35rem; }
-  }
+.btn:hover {
+    background: #ffffff;
+    color: #008f7c;
+    box-shadow: 0 0 20px #00ffd0;
+}
+
+/* ENLACES */
+a {
+    color: #00ffd0;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: white;
+    text-shadow: 0 0 12px #00ffd0;
+}
+
+/* LINEAS */
+hr {
+    border: none;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #00ffd0, #008cff, transparent);
+    margin: 40px 0;
+}
+
+/* ANIMACION */
+@keyframes brillo {
+    0%, 100% {
+        text-shadow: 0 0 5px #00ffd0;
+    }
+    50% {
+        text-shadow: 0 0 20px #00ffd0, 0 0 35px #008cff;
+    }
+}
+
+h1 {
+    animation: brillo 3s infinite;
+}
+
+/* ADAPTACION MOVIL */
+@media(max-width:768px) {
+    h1 {
+        font-size: 26px;
+    }
+
+    .container {
+        padding: 15px;
+    }
+}
 </style>
 </head>
 <body>
