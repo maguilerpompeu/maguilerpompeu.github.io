@@ -358,96 +358,105 @@ Composition. J. Agric. Food Chem. 2002, 50, 6130-6135. <a https://doi.org/10.102
 </button>
 
 <style>body {
-  background: radial-gradient(circle at top, #163c35, #050b12 75%);
-  color: #eafff5;
+  background: linear-gradient(135deg, #09051c, #101c3d, #230c38);
+  background-attachment: fixed;
+  color: #f4edff;
   font-family: 'Segoe UI', sans-serif;
 }
 
-/* TÍTULOS NEÓN */
-h1, h2, h3 {
-  color: #39ffb6;
-  text-shadow: 0 0 8px #00ffae, 0 0 20px #00ffae;
-  letter-spacing: 1px;
+/* TÍTULOS */
+h1 {
+  color: #d7aaff;
+  text-shadow: 0 0 10px #a855f7, 0 0 30px #7c3aed;
+  text-align: center;
+  letter-spacing: 3px;
 }
 
-/* TARJETAS CON LUZ LED */
+h2, h3 {
+  color: #62eaff;
+  text-shadow: 0 0 12px #00cfff;
+}
+
+/* TARJETAS DE CRISTAL */
 .card {
-  background: rgba(10, 30, 35, 0.85);
-  border: 1px solid #00ffc3;
-  border-radius: 18px;
+  background: rgba(255,255,255,0.07);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(160,120,255,0.5);
+  border-radius: 22px;
   color: white;
-  box-shadow: 0 0 10px #00ffc344,
-              0 0 25px #00ffc322;
-  transition: 0.35s;
+  box-shadow: 0 8px 30px #8b5cf633;
+  transition: all .4s ease;
 }
 
 .card:hover {
-  transform: translateY(-8px) scale(1.02);
-  box-shadow: 0 0 15px #00ffc3,
-              0 0 35px #00ffc388;
+  transform: translateY(-10px) rotateX(3deg);
+  border-color: #54eaff;
+  box-shadow: 0 0 30px #8b5cfb99;
 }
 
-/* TABLAS FUTURISTAS */
+/* TABLAS */
 table {
-  border-radius: 12px;
-  overflow: hidden;
-  background: #101f27;
+  background: rgba(15, 20, 50, 0.9);
   color: white;
+  border-radius: 15px;
+  overflow: hidden;
 }
 
 th {
-  background: #087c68 !important;
-  color: #ffffff !important;
+  background: linear-gradient(90deg, #7138c9, #087eae) !important;
+  color: white !important;
 }
 
 td {
-  border-color: #176b5b !important;
+  border-color: #6546a5 !important;
 }
 
 tr:hover td {
-  background: #16483e;
+  background: #29204f;
 }
 
-/* BOTONES INTERACTIVOS */
+/* BOTONES */
 .btn {
-  background: linear-gradient(90deg, #00c995, #00aaff);
-  color: #001a19;
+  background: linear-gradient(90deg, #a855f7, #06b6d4);
   border: none;
   border-radius: 30px;
-  font-weight: bold;
-  box-shadow: 0 0 12px #00ffc377;
-  transition: 0.3s;
+  color: white;
+  padding: 11px 25px;
+  box-shadow: 0 0 15px #a855f766;
+  transition: .3s;
 }
 
 .btn:hover {
-  transform: scale(1.08);
-  box-shadow: 0 0 25px #00ffc3;
+  transform: scale(1.1);
+  box-shadow: 0 0 30px #06b6d4;
   color: white;
 }
 
-/* EFECTO LED EN SECCIONES */
+/* SECCIONES */
 section {
-  border-left: 3px solid #00ffc3;
-  padding: 20px;
+  background: rgba(100, 70, 180, 0.10);
+  border: 1px solid #7652bd;
+  border-radius: 18px;
+  padding: 25px;
   margin-bottom: 25px;
-  background: rgba(0, 255, 195, 0.04);
-  border-radius: 12px;
+  box-shadow: 0 0 15px #7138c933;
 }
 
-/* SELECCIÓN DE TEXTO */
+/* IMÁGENES */
+img {
+  border-radius: 16px;
+  transition: .4s;
+}
+
+img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 25px #06d9ff88;
+}
+
+/* SELECCIÓN */
 ::selection {
-  background: #00ffc3;
-  color: #001a19;
-}
-
-/* ANIMACIÓN DE LUZ */
-@keyframes led {
-  0%, 100% { box-shadow: 0 0 5px #00ffc3; }
-  50% { box-shadow: 0 0 22px #00ffc3; }
-}
-
-h1 {
-  animation: led 2s infinite; </style>
+  background: #a855f7;
+  color: white;-}</style>
 
 </style>
 
