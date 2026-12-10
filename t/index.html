@@ -343,8 +343,118 @@ Composition. J. Agric. Food Chem. 2002, 50, 6130-6135. <a https://doi.org/10.102
 </button>
 
 <style>
+<button onclick="document.body.classList.toggle('modo-neon')">
+  ⚡ ACTIVAR / DESACTIVAR NEÓN
+</button>
+
+<style>
+.modo-neon {
+  filter: hue-rotate(35deg) brightness(1.3);}</style>
+
+
+</style
+<button onclick="document.body.classList.toggle('modo-neon')">
+  ⚡ ACTIVAR / DESACTIVAR NEÓN
+</button>
+
+<style>body {
+  background: radial-gradient(circle at top, #163c35, #050b12 75%);
+  color: #eafff5;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* TÍTULOS NEÓN */
+h1, h2, h3 {
+  color: #39ffb6;
+  text-shadow: 0 0 8px #00ffae, 0 0 20px #00ffae;
+  letter-spacing: 1px;
+}
+
+/* TARJETAS CON LUZ LED */
+.card {
+  background: rgba(10, 30, 35, 0.85);
+  border: 1px solid #00ffc3;
+  border-radius: 18px;
+  color: white;
+  box-shadow: 0 0 10px #00ffc344,
+              0 0 25px #00ffc322;
+  transition: 0.35s;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 0 15px #00ffc3,
+              0 0 35px #00ffc388;
+}
+
+/* TABLAS FUTURISTAS */
+table {
+  border-radius: 12px;
+  overflow: hidden;
+  background: #101f27;
+  color: white;
+}
+
+th {
+  background: #087c68 !important;
+  color: #ffffff !important;
+}
+
+td {
+  border-color: #176b5b !important;
+}
+
+tr:hover td {
+  background: #16483e;
+}
+
+/* BOTONES INTERACTIVOS */
+.btn {
+  background: linear-gradient(90deg, #00c995, #00aaff);
+  color: #001a19;
+  border: none;
+  border-radius: 30px;
+  font-weight: bold;
+  box-shadow: 0 0 12px #00ffc377;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 25px #00ffc3;
+  color: white;
+}
+
+/* EFECTO LED EN SECCIONES */
+section {
+  border-left: 3px solid #00ffc3;
+  padding: 20px;
+  margin-bottom: 25px;
+  background: rgba(0, 255, 195, 0.04);
+  border-radius: 12px;
+}
+
+/* SELECCIÓN DE TEXTO */
+::selection {
+  background: #00ffc3;
+  color: #001a19;
+}
+
+/* ANIMACIÓN DE LUZ */
+@keyframes led {
+  0%, 100% { box-shadow: 0 0 5px #00ffc3; }
+  50% { box-shadow: 0 0 22px #00ffc3; }
+}
+
+h1 {
+  animation: led 2s infinite; </style>
+<style> <button onclick="document.body.classList.toggle('modo-neon')">
+  ⚡ ACTIVAR / DESACTIVAR NEÓN
+</button>
+
+<style>
 .modo-neon {
   filter: hue-rotate(35deg) brightness(1.3);
 }
 </style>
-</style>
+
